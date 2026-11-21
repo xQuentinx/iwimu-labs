@@ -1,0 +1,248 @@
+{
+  "nazwa": "Wybór miejsca i rodzajów treningu",
+  "cel": "trening",
+  "atrybuty": {
+    "temperatura": {
+      "typ": "liczba",
+      "pytanie": "Jaka jest temperatura (°C)?",
+      "zakres": [-20, 40]
+    },
+    "czas_min": {
+      "typ": "liczba",
+      "pytanie": "Ile minut masz na trening?",
+      "zakres": [15, 180]
+    },
+    "pogoda": {
+      "typ": "wybor",
+      "pytanie": "Jaka jest pogoda na zewnątrz?",
+      "wartosci": ["Brzydka", "Ładna"]
+    },
+    "cel_treningu": {
+      "typ": "wybor",
+      "pytanie": "Jaki jest cel dzisiejszego treningu?",
+      "wartosci": ["Regeneracja", "Kardio", "Siłowy"]
+    },
+    "zmeczenie": {
+      "typ": "wybor",
+      "pytanie": "Jakie jest Twoje zmęczenie?",
+      "wartosci": ["Małe", "Duże"]
+    },
+    "sprzet": {
+      "typ": "wybor",
+      "pytanie": "Jaki sprzęt wybierasz?",
+      "wartosci": ["Rower", "Buty do biegania"]
+    },
+    "preferencja_miejsca": {
+      "typ": "wybor",
+      "pytanie": "Gdzie wolisz ćwiczyć?",
+      "wartosci": ["Klub fitness", "W domu"]
+    },
+    "lokalizacja": {
+      "typ": "wniosek",
+      "wartosci": ["w_pomieszczeniu", "na_zewnatrz"]
+    },
+    "strefa_intensywnosci": {
+      "typ": "wniosek",
+      "wartosci": ["niska", "wysoka"]
+    },
+    "rodzaj_aktywnosci": {
+      "typ": "wniosek",
+      "wartosci": ["regeneracyjna", "kondycyjna", "swoisty_silowa"]
+    },
+    "trening": {
+      "typ": "wniosek",
+      "wartosci": [
+        "TRENING MOBILITY I JOGA W DOMU",
+        "SAUNA I ROZCIĄGANIE NA SIŁOWNI",
+        "BIEŻNIA NA SIŁOWNI - INTERWAŁY",
+        "TRENAŻER ROWEROWY W DOMU",
+        "SIŁOWNIA - TRENING CIĘŻKI FBW",
+        "TRENING SIŁOWY W DOMU (HANTLE)",
+        "SZYBKI BIEG W II ZAKRESIE TĘTNA",
+        "SPACER REGENERACYJNY W TERENIE",
+        "DŁUGI BIEG TLENOWY W TERENIE",
+        "DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM",
+        "SZOSOWY TRENING ROWEROWY",
+        "LEKKI ROZRUCH BIEGOWY",
+        "MOCNY TEMPORUN BIEGOWY",
+        "KRÓTKI BIEG O PORANKU LUB WIECZOREM",
+        "DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU",
+        "DOMOWY TRENING INTERWAŁOWY TABATA",
+        "ROZCIĄGANIE POZA SEZONEM",
+        "REGENERACJA BIERNA",
+        "SPACER W DESZCZU",
+        "JAZDA NA ROWERZE STACJONARNYM"
+      ]
+    }
+  },
+  "reguly": [
+    {
+      "id": "P1",
+      "jesli": [["pogoda", "==", "Brzydka"]],
+      "to": ["lokalizacja", "w_pomieszczeniu"],
+      "metafora": "Brzydka pogoda zmusza do treningu pod dachem."
+    },
+    {
+      "id": "P2",
+      "jesli": [["pogoda", "==", "Ładna"]],
+      "to": ["lokalizacja", "na_zewnatrz"],
+      "metafora": "Ładna pogoda zachęca do aktywności na świeżym powietrzu."
+    },
+    {
+      "id": "P3",
+      "jesli": [["zmeczenie", "==", "Duże"]],
+      "to": ["strefa_intensywnosci", "niska"],
+      "metafora": "Duże zmęczenie wymaga niskiej intensywności."
+    },
+    {
+      "id": "P4",
+      "jesli": [["zmeczenie", "==", "Małe"]],
+      "to": ["strefa_intensywnosci", "wysoka"],
+      "metafora": "Wypoczęty organizm pozwala na wysoką intensywność."
+    },
+    {
+      "id": "P5",
+      "jesli": [["cel_treningu", "==", "Regeneracja"]],
+      "to": ["rodzaj_aktywnosci", "regeneracyjna"],
+      "metafora": "Cel regeneracja wymusza aktywność regeneracyjną."
+    },
+    {
+      "id": "P6",
+      "jesli": [["cel_treningu", "==", "Kardio"]],
+      "to": ["rodzaj_aktywnosci", "kondycyjna"],
+      "metafora": "Kardio to budowanie kondycji."
+    },
+    {
+      "id": "P7",
+      "jesli": [["cel_treningu", "==", "Siłowy"]],
+      "to": ["rodzaj_aktywnosci", "swoisty_silowa"],
+      "metafora": "Trening siłowy to praca z ciężarem."
+    },
+    {
+      "id": "R17",
+      "jesli": [["temperatura", "<", -5]],
+      "to": ["trening", "ROZCIĄGANIE POZA SEZONEM"],
+      "metafora": "Skrajny mróz wyklucza aktywność na zewnątrz i zmusza do gimnastyki.",
+      "coto": "Sesja gimnastyki korekcyjnej i rozciągania w ogrzewanym pokoju."
+    },
+    {
+      "id": "R1",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["rodzaj_aktywnosci", "==", "regeneracyjna"], ["strefa_intensywnosci", "==", "wysoka"]],
+      "to": ["trening", "TRENING MOBILITY I JOGA W DOMU"],
+      "metafora": "Lekka regeneracja w domowych warunkach.",
+      "coto": "Ćwiczenia rozciągające i mobilizacyjne wykonywane na macie w domu."
+    },
+    {
+      "id": "R2",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["rodzaj_aktywnosci", "==", "regeneracyjna"], ["strefa_intensywnosci", "==", "niska"]],
+      "to": ["trening", "SAUNA I ROZCIĄGANIE NA SIŁOWNI"],
+      "metafora": "Głęboka regeneracja połączona z ciepłem sauny.",
+      "coto": "Wizyta w strefie SPA na siłowni, sauna i delikatne rozciąganie."
+    },
+    {
+      "id": "R3",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["rodzaj_aktywnosci", "==", "kondycyjna"], ["czas_min", "<=", 45]],
+      "to": ["trening", "BIEŻNIA NA SIŁOWNI - INTERWAŁY"],
+      "metafora": "Krótkie i intensywne kardio pod dachem.",
+      "coto": "Trening interwałowy na bieżni mechanicznej w klubie fitness."
+    },
+    {
+      "id": "R4",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["rodzaj_aktywnosci", "==", "kondycyjna"], ["czas_min", ">", 45]],
+      "to": ["trening", "TRENAŻER ROWEROWY W DOMU"],
+      "metafora": "Długie kardio kolarskie bez wychodzenia na deszcz.",
+      "coto": "Jazda na trenażerze kolarskim z podłączoną aplikacją treningową."
+    },
+    {
+      "id": "R5",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["rodzaj_aktywnosci", "==", "swoisty_silowa"], ["preferencja_miejsca", "==", "Klub fitness"]],
+      "to": ["trening", "SIŁOWNIA - TRENING CIĘŻKI FBW"],
+      "metafora": "Pełny trening siłowy ze sztangami i hantlami.",
+      "coto": "Trening ogólnorozwojowy Full Body Workout z wolnymi ciężarami."
+    },
+    {
+      "id": "R6",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["rodzaj_aktywnosci", "==", "swoisty_silowa"], ["preferencja_miejsca", "==", "W domu"]],
+      "to": ["trening", "TRENING SIŁOWY W DOMU (HANTLE)"],
+      "metafora": "Trening oporowy w warunkach domowych.",
+      "coto": "Zestaw ćwiczeń siłowych z wykorzystaniem regulowanych hantli."
+    },
+    {
+      "id": "R7",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", "<", 10], ["czas_min", "<=", 45]],
+      "to": ["trening", "SZYBKI BIEG W II ZAKRESIE TĘTNA"],
+      "metafora": "Dynamiczny bieg zapobiegający wychłodzeniu.",
+      "coto": "Krótki bieg tlenowy w umiarkowanym tempie przy niskiej temperaturze."
+    },
+    {
+      "id": "R8",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", "<", 10], ["czas_min", ">", 45], ["strefa_intensywnosci", "==", "niska"]],
+      "to": ["trening", "SPACER REGENERACYJNY W TERENIE"],
+      "metafora": "Spokojne przebywanie na świeżym powietrzu mimo chłodu.",
+      "coto": "Długi marsz w odpowiednim ubraniu ochronnym."
+    },
+    {
+      "id": "R9",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", "<", 10], ["czas_min", ">", 45], ["strefa_intensywnosci", "==", "wysoka"]],
+      "to": ["trening", "DŁUGI BIEG TLENOWY W TERENIE"],
+      "metafora": "Budowanie wytrzymałości w chłodne dni.",
+      "coto": "Długie wybieganie ścieżkami leśnymi w II strefie tętna."
+    },
+    {
+      "id": "R10",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", ">=", 10], ["temperatura", "<=", 22], ["sprzet", "==", "Rower"], ["czas_min", "<=", 45]],
+      "to": ["trening", "DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM"],
+      "metafora": "Szybki wypad rowerowy w idealnych warunkach.",
+      "coto": "Krótka pętla szutrowo-asfaltowa na rowerze gravelowym."
+    },
+    {
+      "id": "R11",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", ">=", 10], ["temperatura", "<=", 22], ["sprzet", "==", "Rower"], ["czas_min", ">", 45]],
+      "to": ["trening", "SZOSOWY TRENING ROWEROWY"],
+      "metafora": "Długa jednostka kolarska na szosie.",
+      "coto": "Wielogodzinny trening kolarski na drogach asfaltowych."
+    },
+    {
+      "id": "R12",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", ">=", 10], ["temperatura", "<=", 22], ["sprzet", "==", "Buty do biegania"], ["strefa_intensywnosci", "==", "niska"]],
+      "to": ["trening", "LEKKI ROZRUCH BIEGOWY"],
+      "metafora": "Swobodny bieg regeneracyjny w optymalnej temperaturze.",
+      "coto": "Trucht w I strefie tętna mający na celu dotlenienie organizmu."
+    },
+    {
+      "id": "R13",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", ">=", 10], ["temperatura", "<=", 22], ["sprzet", "==", "Buty do biegania"], ["strefa_intensywnosci", "==", "wysoka"]],
+      "to": ["trening", "MOCNY TEMPORUN BIEGOWY"],
+      "metafora": "Trening wartościowy w optymalnej pogodzie.",
+      "coto": "Bieg w progu przemian tlenowych (IV strefa tętna)."
+    },
+    {
+      "id": "R14",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", ">", 22], ["czas_min", "<=", 45]],
+      "to": ["trening", "KRÓTKI BIEG O PORANKU LUB WIECZOREM"],
+      "metafora": "Unikanie największego upału w ciągu dnia.",
+      "coto": "Bieg wykonany przed wschodem słońca lub po jego zachodzie."
+    },
+    {
+      "id": "R15",
+      "jesli": [["lokalizacja", "==", "na_zewnatrz"], ["temperatura", ">", 22], ["czas_min", ">", 45]],
+      "to": ["trening", "DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU"],
+      "metafora": "Chłodzenie pędem powietrza podczas upału.",
+      "coto": "Wycieczka rowerowa trasą osłoniętą przez drzewa."
+    },
+    {
+      "id": "R16",
+      "jesli": [["lokalizacja", "==", "w_pomieszczeniu"], ["czas_min", "<=", 20]],
+      "to": ["trening", "DOMOWY TRENING INTERWAŁOWY TABATA"],
+      "metafora": "Maksymalny efekt przy minimalnym czasie w domu.",
+      "coto": "Intensywny trening kalisteniczny w protokole Tabata."
+    },
+    {
+      "id": "R18",
+      "jesli": [["pogoda", "==", "Brzydka"], ["rodzaj_aktywnosci", "==", "regeneracyjna"], ["czas_min", ">", 120]],
+      "to": ["trening", "REGENERACJA BIERNA"],
+      "metafora": "Całkowity odpoczynek od aktywności.",
+      "coto": "Dzień wolny od treningu przeznaczony na sen i odżywianie."
+    }
+  ]
+}
