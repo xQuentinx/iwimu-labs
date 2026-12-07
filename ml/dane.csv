@@ -1,0 +1,1501 @@
+sample_id,temperatura,czas_min,pogoda,cel_treningu,zmeczenie,sprzet,preferencja_miejsca,trening,label_source
+1,-15,143,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+2,22,48,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+3,23,145,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+4,2,45,Ładna,Siłowy,Duże,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+5,13,88,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+6,-17,157,Ładna,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+7,22,73,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+8,27,141,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+9,13,40,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+10,39,83,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+11,28,46,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+12,-7,108,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+13,18,131,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+14,29,154,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+15,18,38,Ładna,Regeneracja,Duże,Rower,W domu,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+16,28,144,Ładna,Kardio,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+17,13,91,Ładna,Kardio,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+18,-14,87,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+19,-16,141,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+20,14,146,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+21,39,50,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+22,-6,151,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+23,6,124,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+24,20,82,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+25,0,18,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+26,8,134,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+27,10,130,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+28,-2,128,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+29,0,34,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+30,22,90,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+31,-5,134,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+32,-15,89,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+33,24,65,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+34,32,18,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+35,-2,119,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+36,-15,140,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+37,-9,69,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+38,15,146,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+39,7,72,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+40,38,84,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+41,-4,95,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+42,14,105,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+43,13,101,Ładna,Kardio,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+44,30,16,Ładna,Kardio,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+45,-1,33,Ładna,Siłowy,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+46,20,136,Ładna,Siłowy,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+47,17,167,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+48,13,105,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+49,38,67,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+50,11,165,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+51,12,22,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+52,34,30,Ładna,Siłowy,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+53,-13,101,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+54,20,83,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+55,3,58,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+56,-13,26,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+57,2,114,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+58,-2,180,Ładna,Regeneracja,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+59,6,38,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+60,-12,17,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+61,36,130,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+62,29,19,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+63,6,35,Ładna,Siłowy,Małe,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+64,-2,36,Brzydka,Kardio,Duże,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+65,11,62,Ładna,Siłowy,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+66,13,39,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+67,25,84,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+68,36,137,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+69,31,17,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+70,28,91,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+71,36,159,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+72,2,168,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+73,-4,90,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+74,25,154,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+75,9,113,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+76,-2,168,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+77,-11,62,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+78,-19,132,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+79,6,113,Ładna,Siłowy,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+80,-1,178,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+81,12,22,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+82,-5,121,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+83,-20,77,Ładna,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+84,30,32,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+85,31,155,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+86,28,111,Ładna,Kardio,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+87,25,37,Ładna,Kardio,Małe,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+88,32,153,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+89,-5,59,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+90,5,115,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+91,24,69,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+92,-2,146,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+93,26,69,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+94,19,48,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+95,-16,62,Brzydka,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+96,22,98,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+97,18,30,Ładna,Siłowy,Duże,Rower,W domu,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+98,37,135,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+99,4,113,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+100,37,29,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+101,11,117,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+102,14,94,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+103,36,147,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+104,36,155,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+105,9,124,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+106,20,136,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+107,18,59,Ładna,Kardio,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+108,-11,174,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+109,24,78,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+110,37,74,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+111,19,178,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+112,-13,59,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+113,9,112,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+114,7,134,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+115,-1,88,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+116,27,105,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+117,21,62,Ładna,Siłowy,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+118,40,18,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+119,21,163,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+120,-12,156,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+121,-3,123,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+122,-17,151,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+123,-3,156,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+124,36,34,Ładna,Siłowy,Duże,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+125,7,21,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+126,10,104,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+127,7,40,Ładna,Siłowy,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+128,-4,31,Ładna,Kardio,Duże,Buty do biegania,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+129,11,24,Brzydka,Kardio,Małe,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+130,33,91,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+131,26,45,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+132,27,57,Ładna,Siłowy,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+133,-5,172,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+134,22,57,Ładna,Kardio,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+135,8,99,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+136,-13,176,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+137,17,86,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+138,5,40,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+139,16,67,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+140,8,39,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+141,15,131,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+142,-1,55,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+143,12,118,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+144,24,107,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+145,24,101,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+146,31,78,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+147,32,154,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+148,0,95,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+149,35,17,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+150,2,132,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+151,11,75,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+152,27,85,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+153,25,79,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+154,-8,140,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+155,5,153,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+156,31,148,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+157,31,80,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+158,6,94,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+159,-6,165,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+160,-3,47,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+161,-20,28,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+162,18,107,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+163,17,24,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+164,0,169,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+165,22,156,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+166,15,34,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+167,31,103,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+168,35,119,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+169,-1,46,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+170,7,84,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+171,5,61,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+172,39,148,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+173,19,164,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+174,27,91,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+175,29,88,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+176,39,32,Ładna,Regeneracja,Małe,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+177,39,139,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+178,-18,99,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+179,32,92,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+180,28,122,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+181,-4,168,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+182,2,173,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+183,26,133,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+184,25,80,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+185,-14,118,Brzydka,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+186,11,58,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+187,22,163,Ładna,Siłowy,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+188,32,102,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+189,23,112,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+190,34,158,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+191,7,134,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+192,-2,143,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+193,-9,180,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+194,3,97,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+195,-14,75,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+196,-19,65,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+197,7,84,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+198,12,177,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+199,14,69,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+200,25,50,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+201,32,55,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+202,33,15,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+203,15,145,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+204,40,112,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+205,-4,145,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+206,-14,85,Ładna,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+207,37,86,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+208,-14,63,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+209,40,90,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+210,-17,156,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+211,34,130,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+212,4,53,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+213,5,158,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+214,9,19,Brzydka,Kardio,Małe,Buty do biegania,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+215,8,154,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+216,-6,166,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+217,25,69,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+218,8,158,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+219,-1,37,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+220,-9,150,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+221,9,55,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+222,31,97,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+223,7,42,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+224,-5,56,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+225,35,178,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+226,-1,105,Ładna,Regeneracja,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+227,11,83,Ładna,Regeneracja,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+228,-19,137,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+229,20,135,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+230,-1,35,Ładna,Regeneracja,Duże,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+231,27,38,Ładna,Siłowy,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+232,10,35,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+233,13,179,Ładna,Kardio,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+234,34,30,Ładna,Kardio,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+235,-9,60,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+236,-3,72,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+237,-17,113,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+238,-5,117,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+239,25,127,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+240,26,134,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+241,37,17,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+242,4,170,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+243,-11,128,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+244,-10,128,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+245,-6,50,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+246,33,122,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+247,19,136,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+248,-14,144,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+249,10,31,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+250,-19,49,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+251,36,162,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+252,17,109,Ładna,Kardio,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+253,15,170,Ładna,Kardio,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+254,3,75,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+255,-2,128,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+256,-6,47,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+257,0,61,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+258,11,24,Brzydka,Kardio,Małe,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+259,-20,94,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+260,10,161,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+261,-1,141,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+262,40,116,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+263,5,37,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+264,-15,150,Ładna,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+265,11,42,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+266,31,77,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+267,31,76,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+268,27,22,Brzydka,Kardio,Duże,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+269,-6,163,Ładna,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+270,31,117,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+271,-9,55,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+272,33,139,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+273,0,55,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+274,34,15,Ładna,Regeneracja,Duże,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+275,7,102,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+276,-12,74,Brzydka,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+277,30,173,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+278,-8,42,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+279,-11,167,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+280,8,176,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+281,31,179,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+282,8,154,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+283,14,23,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+284,17,23,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+285,-8,168,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+286,-20,106,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+287,4,91,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+288,18,97,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+289,5,135,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+290,16,27,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+291,13,44,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+292,-18,179,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+293,-4,179,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+294,-2,74,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+295,4,81,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+296,11,135,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+297,4,71,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+298,-13,152,Brzydka,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+299,24,125,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+300,-8,41,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+301,35,125,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+302,-12,61,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+303,25,48,Ładna,Kardio,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+304,38,111,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+305,-17,68,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+306,21,105,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+307,38,116,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+308,32,69,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+309,7,119,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+310,35,173,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+311,-19,138,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+312,9,118,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+313,18,63,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+314,5,62,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+315,14,42,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+316,28,37,Ładna,Regeneracja,Małe,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+317,16,34,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+318,-9,172,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+319,33,169,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+320,-12,112,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+321,-7,125,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+322,-10,40,Brzydka,Kardio,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+323,-3,128,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+324,40,20,Ładna,Regeneracja,Małe,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+325,-13,177,Brzydka,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+326,5,49,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+327,-1,145,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+328,5,80,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+329,-10,96,Brzydka,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+330,33,167,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+331,-3,26,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+332,6,156,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+333,25,151,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+334,32,59,Ładna,Kardio,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+335,-18,30,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+336,-5,69,Ładna,Regeneracja,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+337,23,92,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+338,-8,122,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+339,0,44,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+340,4,131,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+341,-10,89,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+342,39,173,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+343,8,123,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+344,14,138,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+345,8,19,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+346,9,117,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+347,-14,152,Brzydka,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+348,-4,36,Ładna,Regeneracja,Małe,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+349,19,127,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+350,-8,114,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+351,31,162,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+352,37,93,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+353,8,47,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+354,-14,83,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+355,-16,37,Ładna,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+356,2,55,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+357,36,116,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+358,36,131,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+359,8,117,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+360,26,32,Ładna,Siłowy,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+361,6,22,Brzydka,Kardio,Małe,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+362,37,29,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+363,28,177,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+364,39,173,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+365,8,36,Ładna,Regeneracja,Małe,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+366,-14,147,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+367,20,82,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+368,36,148,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+369,-4,89,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+370,20,73,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+371,-16,77,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+372,24,175,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+373,26,140,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+374,36,45,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+375,20,171,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+376,15,177,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+377,35,108,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+378,31,54,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+379,14,145,Ładna,Regeneracja,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+380,2,156,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+381,6,143,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+382,38,27,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+383,36,113,Ładna,Siłowy,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+384,-14,79,Ładna,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+385,18,178,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+386,2,36,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+387,-7,154,Brzydka,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+388,33,25,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+389,6,129,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+390,2,146,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+391,38,101,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+392,-9,96,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+393,-8,82,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+394,-16,111,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+395,1,86,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+396,12,76,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+397,-8,132,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+398,-18,66,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+399,-3,24,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+400,12,26,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+401,28,88,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+402,-2,146,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+403,-8,30,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+404,30,36,Ładna,Kardio,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+405,18,36,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+406,13,175,Ładna,Regeneracja,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+407,26,95,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+408,2,47,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+409,14,144,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+410,17,29,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+411,-3,176,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+412,37,159,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+413,1,40,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+414,14,75,Ładna,Regeneracja,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+415,28,48,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+416,32,118,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+417,8,52,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+418,3,69,Ładna,Regeneracja,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+419,17,68,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+420,6,149,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+421,23,170,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+422,10,103,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+423,-4,180,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+424,5,176,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+425,23,120,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+426,8,97,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+427,28,151,Ładna,Kardio,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+428,6,90,Ładna,Regeneracja,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+429,-2,72,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+430,38,132,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+431,2,98,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+432,-7,114,Ładna,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+433,2,119,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+434,-4,108,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+435,-3,47,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+436,33,135,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+437,25,74,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+438,-4,56,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+439,30,132,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+440,27,111,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+441,6,151,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+442,-10,53,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+443,35,139,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+444,-13,17,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+445,34,54,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+446,10,119,Ładna,Regeneracja,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+447,8,116,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+448,28,74,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+449,15,94,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+450,14,141,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+451,23,52,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+452,40,125,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+453,-13,81,Ładna,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+454,37,86,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+455,-7,43,Brzydka,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+456,37,142,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+457,20,46,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+458,-4,167,Ładna,Siłowy,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+459,40,150,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+460,38,108,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+461,22,57,Ładna,Siłowy,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+462,3,137,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+463,14,109,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+464,-8,163,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+465,-12,80,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+466,-9,43,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+467,25,158,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+468,39,42,Brzydka,Kardio,Małe,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+469,-16,55,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+470,-15,83,Brzydka,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+471,4,91,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+472,35,104,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+473,-13,57,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+474,4,169,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+475,-5,20,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+476,27,41,Brzydka,Kardio,Duże,Buty do biegania,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+477,-5,155,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+478,32,104,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+479,16,36,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+480,24,176,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+481,40,138,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+482,-3,85,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+483,21,98,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+484,28,174,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+485,-3,127,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+486,28,90,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+487,-11,178,Brzydka,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+488,8,26,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+489,17,160,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+490,3,116,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+491,-5,142,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+492,20,170,Ładna,Siłowy,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+493,35,133,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+494,-17,90,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+495,31,80,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+496,25,104,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+497,24,162,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+498,27,147,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+499,0,174,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+500,25,169,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+501,-17,121,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+502,29,24,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+503,-4,176,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+504,0,152,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+505,-9,34,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+506,-16,19,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+507,-15,143,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+508,18,88,Ładna,Siłowy,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+509,22,72,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+510,28,144,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+511,28,154,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+512,32,161,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+513,25,50,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+514,-3,178,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+515,-3,118,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+516,-12,69,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+517,17,27,Ładna,Kardio,Małe,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+518,-15,180,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+519,27,54,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+520,26,174,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+521,24,169,Ładna,Kardio,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+522,16,180,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+523,20,94,Ładna,Siłowy,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+524,8,175,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+525,5,51,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+526,6,75,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+527,-7,109,Ładna,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+528,-10,81,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+529,-2,83,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+530,35,171,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+531,1,180,Ładna,Regeneracja,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+532,-5,128,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+533,-20,179,Brzydka,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+534,32,81,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+535,20,153,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+536,40,89,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+537,38,59,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+538,14,43,Ładna,Kardio,Duże,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+539,21,139,Ładna,Kardio,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+540,-13,86,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+541,-17,52,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+542,-19,177,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+543,34,60,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+544,15,148,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+545,11,115,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+546,-16,90,Ładna,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+547,13,44,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+548,-11,163,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+549,-9,114,Ładna,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+550,-2,167,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+551,24,22,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+552,-19,69,Brzydka,Kardio,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+553,18,143,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+554,-14,158,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+555,-10,22,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+556,5,28,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+557,6,48,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+558,36,101,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+559,23,176,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+560,13,146,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+561,37,117,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+562,-11,125,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+563,-9,155,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+564,-1,169,Ładna,Regeneracja,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+565,39,44,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+566,37,101,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+567,20,77,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+568,17,94,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+569,19,178,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+570,21,157,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+571,26,140,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+572,31,136,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+573,28,173,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+574,33,129,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+575,-9,129,Brzydka,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+576,-12,49,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+577,-4,61,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+578,2,69,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+579,7,56,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+580,29,15,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+581,-12,18,Ładna,Kardio,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+582,5,137,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+583,-1,18,Ładna,Kardio,Małe,Buty do biegania,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+584,-3,142,Ładna,Kardio,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+585,39,177,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+586,13,104,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+587,-9,17,Brzydka,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+588,-1,15,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+589,-19,36,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+590,-4,145,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+591,-20,169,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+592,-5,161,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+593,-13,61,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+594,12,166,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+595,-8,20,Brzydka,Kardio,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+596,21,91,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+597,10,73,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+598,8,123,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+599,-4,50,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+600,-18,108,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+601,21,139,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+602,37,52,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+603,21,179,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+604,11,152,Ładna,Siłowy,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+605,1,17,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+606,-18,171,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+607,30,20,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+608,3,84,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+609,-1,29,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+610,26,114,Ładna,Kardio,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+611,28,103,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+612,26,136,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+613,-13,142,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+614,36,96,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+615,-18,30,Brzydka,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+616,26,137,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+617,1,31,Ładna,Regeneracja,Duże,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+618,-18,124,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+619,31,85,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+620,34,167,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+621,-17,84,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+622,-11,142,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+623,9,151,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+624,27,97,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+625,36,102,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+626,15,67,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+627,1,108,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+628,16,44,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+629,-3,57,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+630,37,58,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+631,-13,112,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+632,-11,133,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+633,-1,159,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+634,-15,164,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+635,1,67,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+636,5,66,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+637,9,132,Ładna,Regeneracja,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+638,19,32,Brzydka,Kardio,Duże,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+639,28,172,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+640,-12,156,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+641,8,64,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+642,-5,125,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+643,-2,119,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+644,12,180,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+645,-4,175,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+646,28,73,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+647,12,178,Ładna,Kardio,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+648,14,20,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+649,-16,135,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+650,17,89,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+651,-18,21,Brzydka,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+652,32,139,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+653,34,71,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+654,-15,97,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+655,-4,63,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+656,17,50,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+657,-16,135,Ładna,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+658,24,179,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+659,-6,95,Ładna,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+660,11,107,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+661,17,180,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+662,-9,141,Brzydka,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+663,-14,141,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+664,-19,173,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+665,-3,58,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+666,-8,37,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+667,-11,77,Brzydka,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+668,6,30,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+669,13,109,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+670,-16,100,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+671,-20,26,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+672,-15,64,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+673,24,53,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+674,28,162,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+675,4,39,Ładna,Siłowy,Duże,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+676,9,31,Ładna,Regeneracja,Duże,Buty do biegania,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+677,26,58,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+678,11,58,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+679,26,56,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+680,33,50,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+681,38,155,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+682,-20,33,Brzydka,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+683,-4,22,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+684,16,71,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+685,-2,113,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+686,-9,98,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+687,-7,146,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+688,29,48,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+689,33,69,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+690,39,97,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+691,1,32,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+692,-16,156,Ładna,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+693,25,142,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+694,24,32,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+695,-5,140,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+696,15,92,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+697,-17,112,Brzydka,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+698,26,78,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+699,22,104,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+700,-18,95,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+701,1,124,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+702,28,147,Ładna,Siłowy,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+703,27,31,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+704,33,107,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+705,-9,51,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+706,16,174,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+707,31,158,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+708,2,69,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+709,-11,76,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+710,-6,171,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+711,32,78,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+712,-14,168,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+713,-9,23,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+714,11,179,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+715,21,97,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+716,37,97,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+717,16,171,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+718,19,161,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+719,-5,31,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+720,-12,18,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+721,1,42,Brzydka,Kardio,Duże,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+722,18,63,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+723,-17,164,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+724,17,117,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+725,-18,174,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+726,3,69,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+727,-20,87,Ładna,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+728,12,162,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+729,17,68,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+730,10,33,Ładna,Siłowy,Duże,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+731,13,130,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+732,8,159,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+733,-13,138,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+734,4,94,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+735,-16,180,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+736,25,93,Ładna,Kardio,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+737,-5,130,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+738,36,78,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+739,24,47,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+740,0,48,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+741,32,142,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+742,-13,150,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+743,2,82,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+744,5,153,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+745,9,20,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+746,-6,145,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+747,36,150,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+748,-4,37,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+749,14,151,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+750,38,73,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+751,-11,85,Ładna,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+752,-3,126,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+753,30,162,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+754,6,55,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+755,3,47,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+756,15,62,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+757,0,136,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+758,31,26,Ładna,Regeneracja,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+759,4,138,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+760,4,82,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+761,-1,154,Ładna,Kardio,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+762,-5,45,Brzydka,Kardio,Duże,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+763,17,26,Ładna,Kardio,Małe,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+764,17,109,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+765,-2,111,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+766,29,130,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+767,15,156,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+768,-3,145,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+769,-10,57,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+770,3,25,Ładna,Regeneracja,Duże,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+771,-10,42,Ładna,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+772,3,170,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+773,-19,79,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+774,8,99,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+775,14,121,Ładna,Siłowy,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+776,-5,152,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+777,0,98,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+778,13,100,Ładna,Siłowy,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+779,20,83,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+780,27,66,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+781,34,15,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+782,0,106,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+783,-17,102,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+784,-15,65,Ładna,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+785,32,74,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+786,-9,142,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+787,-18,135,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+788,33,82,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+789,12,126,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+790,36,116,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+791,16,171,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+792,31,150,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+793,-7,162,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+794,1,123,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+795,12,37,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+796,18,51,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+797,-6,129,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+798,3,104,Ładna,Siłowy,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+799,-7,179,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+800,18,156,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+801,0,180,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+802,16,115,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+803,14,136,Ładna,Regeneracja,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+804,-18,48,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+805,7,19,Brzydka,Kardio,Duże,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+806,16,57,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+807,21,127,Ładna,Regeneracja,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+808,39,169,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+809,30,149,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+810,7,105,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+811,1,121,Ładna,Kardio,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+812,2,116,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+813,13,87,Ładna,Regeneracja,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+814,15,162,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+815,23,77,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+816,29,83,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+817,8,124,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+818,7,177,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+819,11,32,Brzydka,Kardio,Duże,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+820,5,123,Ładna,Regeneracja,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+821,25,118,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+822,-5,168,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+823,-12,81,Brzydka,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+824,-11,47,Brzydka,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+825,8,106,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+826,37,81,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+827,33,177,Ładna,Kardio,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+828,40,136,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+829,32,118,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+830,36,66,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+831,20,122,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+832,36,80,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+833,11,103,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+834,-11,151,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+835,-4,132,Ładna,Siłowy,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+836,-11,35,Ładna,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+837,-5,128,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+838,22,100,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+839,23,161,Ładna,Siłowy,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+840,-1,133,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+841,-11,178,Ładna,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+842,-10,125,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+843,12,147,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+844,-11,30,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+845,28,100,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+846,-20,68,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+847,20,175,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+848,-5,168,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+849,-11,110,Ładna,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+850,19,57,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+851,4,151,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+852,23,116,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+853,25,31,Ładna,Kardio,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+854,-6,97,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+855,-8,116,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+856,-2,166,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+857,30,123,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+858,-15,117,Ładna,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+859,-3,138,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+860,15,103,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+861,-5,63,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+862,22,102,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+863,-5,30,Ładna,Regeneracja,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+864,3,73,Ładna,Kardio,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+865,-10,67,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+866,32,15,Ładna,Kardio,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+867,3,25,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+868,40,36,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+869,-2,45,Ładna,Kardio,Duże,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+870,36,126,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+871,-8,176,Brzydka,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+872,36,146,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+873,30,122,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+874,10,91,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+875,10,59,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+876,-6,42,Ładna,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+877,35,83,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+878,7,67,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+879,12,135,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+880,0,16,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+881,-6,51,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+882,27,151,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+883,8,90,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+884,33,43,Ładna,Regeneracja,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+885,-13,92,Ładna,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+886,3,117,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+887,-7,47,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+888,19,24,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+889,6,45,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+890,-5,77,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+891,8,119,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+892,-4,180,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+893,28,69,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+894,-9,60,Ładna,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+895,24,171,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+896,-15,129,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+897,14,154,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+898,2,17,Brzydka,Kardio,Małe,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+899,-16,25,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+900,24,26,Ładna,Regeneracja,Duże,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+901,0,15,Brzydka,Kardio,Małe,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+902,-13,80,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+903,31,24,Ładna,Siłowy,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+904,39,34,Ładna,Siłowy,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+905,-16,114,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+906,-9,104,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+907,20,126,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+908,21,71,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+909,22,15,Brzydka,Kardio,Duże,Buty do biegania,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+910,-5,150,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+911,40,28,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+912,-12,110,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+913,-6,106,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+914,3,57,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+915,14,169,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+916,35,138,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+917,-15,15,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+918,-15,119,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+919,39,112,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+920,1,116,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+921,30,60,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+922,22,46,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+923,8,47,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+924,6,54,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+925,11,42,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+926,-3,55,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+927,37,108,Ładna,Siłowy,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+928,-13,161,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+929,17,160,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+930,13,83,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+931,-4,148,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+932,14,47,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+933,-2,26,Brzydka,Kardio,Duże,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+934,-7,97,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+935,-1,38,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+936,19,129,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+937,-10,95,Brzydka,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+938,-14,120,Ładna,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+939,-14,30,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+940,18,37,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+941,8,73,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+942,9,54,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+943,38,97,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+944,37,93,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+945,-15,134,Brzydka,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+946,-19,93,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+947,29,170,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+948,-3,95,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+949,-15,29,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+950,6,147,Ładna,Regeneracja,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+951,-8,155,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+952,10,111,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+953,22,19,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+954,1,70,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+955,35,101,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+956,-11,46,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+957,30,147,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+958,3,162,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+959,-19,69,Brzydka,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+960,14,170,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+961,32,67,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+962,16,35,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+963,0,122,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+964,34,102,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+965,2,99,Ładna,Kardio,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+966,35,102,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+967,-12,158,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+968,-8,108,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+969,11,87,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+970,22,54,Ładna,Kardio,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+971,32,168,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+972,22,94,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+973,6,101,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+974,29,83,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+975,24,31,Ładna,Kardio,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+976,11,104,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+977,6,117,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+978,31,62,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+979,-14,81,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+980,-15,159,Ładna,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+981,24,108,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+982,-5,139,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+983,7,68,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+984,-4,141,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+985,-14,160,Brzydka,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+986,26,58,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+987,29,107,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+988,40,120,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+989,-19,18,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+990,28,72,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+991,-15,146,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+992,-2,146,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+993,28,106,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+994,6,148,Ładna,Kardio,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+995,-3,108,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+996,31,165,Ładna,Kardio,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+997,-7,127,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+998,10,63,Ładna,Siłowy,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+999,12,116,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1000,23,139,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1001,34,83,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1002,19,175,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1003,6,149,Ładna,Siłowy,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1004,38,115,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1005,7,167,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1006,-10,26,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1007,17,159,Ładna,Regeneracja,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1008,10,179,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1009,3,154,Ładna,Kardio,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1010,-19,19,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1011,-2,147,Ładna,Regeneracja,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1012,-11,53,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1013,12,162,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1014,8,85,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1015,-6,156,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1016,0,39,Ładna,Regeneracja,Małe,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1017,37,97,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1018,11,101,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1019,34,45,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1020,32,17,Brzydka,Kardio,Duże,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1021,-10,141,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1022,7,61,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1023,5,57,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1024,26,118,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1025,4,166,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1026,9,138,Ładna,Kardio,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1027,-17,69,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1028,-18,93,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1029,-2,172,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1030,-13,15,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1031,27,15,Ładna,Regeneracja,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1032,-8,56,Brzydka,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1033,11,117,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1034,22,88,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1035,-3,175,Ładna,Kardio,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1036,7,39,Ładna,Kardio,Duże,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1037,27,161,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1038,-9,48,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1039,27,84,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1040,30,27,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1041,19,60,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1042,-10,87,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1043,-6,79,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1044,-2,171,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1045,26,67,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1046,5,126,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1047,35,165,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1048,-6,56,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1049,39,78,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1050,17,137,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1051,27,160,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1052,-4,160,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1053,40,85,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1054,-15,113,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1055,1,78,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1056,-15,145,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1057,-3,64,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1058,6,138,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1059,40,128,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1060,0,54,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1061,23,159,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1062,26,162,Ładna,Siłowy,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1063,5,148,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1064,18,109,Ładna,Siłowy,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1065,24,151,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1066,-5,108,Ładna,Regeneracja,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1067,-8,165,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1068,-10,136,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1069,38,147,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1070,-9,19,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1071,-14,134,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1072,-2,111,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1073,26,89,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1074,0,94,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1075,-6,42,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1076,-15,67,Brzydka,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1077,30,100,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1078,18,123,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1079,20,150,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1080,22,117,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1081,20,29,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1082,-7,74,Ładna,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1083,12,36,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1084,-7,128,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1085,-14,108,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1086,27,122,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1087,-4,49,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1088,-19,23,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1089,17,170,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1090,-12,160,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1091,-2,79,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1092,21,147,Ładna,Kardio,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1093,-14,104,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1094,13,62,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1095,18,118,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1096,5,108,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1097,23,128,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1098,-3,74,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1099,-16,115,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1100,24,120,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1101,12,85,Ładna,Regeneracja,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1102,3,88,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1103,-12,87,Ładna,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1104,8,149,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1105,-7,172,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1106,-5,42,Ładna,Siłowy,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1107,31,48,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1108,40,121,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1109,-12,18,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1110,35,92,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1111,-7,21,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1112,36,84,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1113,9,100,Ładna,Kardio,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1114,17,138,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1115,13,46,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1116,22,54,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1117,-15,149,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1118,30,41,Ładna,Regeneracja,Małe,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1119,-3,79,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1120,11,167,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1121,9,51,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1122,36,25,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1123,25,152,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1124,12,146,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1125,16,97,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1126,19,82,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1127,36,45,Ładna,Regeneracja,Małe,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1128,-10,50,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1129,32,160,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1130,38,119,Ładna,Siłowy,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1131,-18,113,Brzydka,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1132,-14,24,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1133,-13,130,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1134,-15,85,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1135,-16,38,Ładna,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1136,11,133,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1137,35,24,Ładna,Regeneracja,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1138,19,76,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1139,-8,53,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1140,-7,37,Brzydka,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1141,33,177,Ładna,Kardio,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1142,-1,16,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1143,31,90,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1144,23,59,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1145,-2,104,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1146,-11,82,Brzydka,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1147,40,43,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1148,14,57,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1149,38,29,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1150,-9,84,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1151,-5,172,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1152,9,122,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1153,27,121,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1154,3,123,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1155,-18,151,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1156,-12,126,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1157,20,55,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1158,23,88,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1159,9,89,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1160,-3,66,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1161,9,175,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1162,15,49,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1163,24,130,Ładna,Siłowy,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1164,3,81,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1165,-15,19,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1166,15,24,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1167,0,60,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1168,12,161,Ładna,Regeneracja,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1169,-11,27,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1170,26,110,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1171,-8,68,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1172,21,100,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1173,6,107,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1174,-15,174,Ładna,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1175,9,101,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1176,27,116,Ładna,Kardio,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1177,32,112,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1178,9,131,Ładna,Kardio,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1179,4,78,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1180,11,148,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1181,18,136,Ładna,Kardio,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1182,11,38,Ładna,Kardio,Małe,Rower,W domu,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+1183,-16,157,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1184,3,15,Ładna,Siłowy,Małe,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1185,11,93,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1186,22,145,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1187,9,104,Brzydka,Kardio,Małe,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1188,15,23,Brzydka,Kardio,Duże,Rower,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1189,21,89,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1190,-3,102,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1191,-19,56,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1192,12,121,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1193,-2,180,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1194,13,72,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1195,21,164,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1196,22,72,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1197,19,32,Ładna,Regeneracja,Małe,Rower,W domu,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+1198,10,54,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1199,17,153,Ładna,Regeneracja,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1200,-13,31,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1201,21,49,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1202,17,19,Ładna,Siłowy,Duże,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+1203,21,25,Ładna,Kardio,Duże,Rower,W domu,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+1204,22,54,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1205,14,109,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1206,-16,46,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1207,-2,17,Ładna,Kardio,Małe,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1208,-7,109,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1209,38,107,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1210,-19,92,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1211,14,43,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1212,12,118,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1213,-12,94,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1214,-4,90,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1215,16,147,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1216,-9,91,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1217,31,20,Ładna,Kardio,Duże,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1218,-3,111,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1219,11,150,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1220,5,97,Ładna,Kardio,Duże,Rower,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1221,10,180,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1222,32,30,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1223,37,157,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1224,-20,177,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1225,-18,163,Ładna,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1226,-7,111,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1227,-5,25,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1228,29,83,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1229,40,103,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1230,23,46,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1231,-8,35,Brzydka,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1232,37,17,Ładna,Regeneracja,Duże,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1233,-6,57,Ładna,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1234,17,88,Ładna,Siłowy,Duże,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1235,26,80,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1236,17,127,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1237,-1,24,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1238,36,171,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1239,33,93,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1240,-19,173,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1241,34,36,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1242,-6,104,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1243,7,160,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1244,-9,180,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1245,10,163,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1246,-1,131,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1247,26,104,Ładna,Kardio,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1248,25,114,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1249,6,39,Ładna,Kardio,Małe,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1250,-13,82,Ładna,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1251,-8,43,Brzydka,Siłowy,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1252,34,52,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1253,-2,52,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1254,35,98,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1255,-12,111,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1256,11,56,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1257,17,44,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1258,27,127,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1259,16,60,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1260,36,93,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1261,10,76,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1262,-11,119,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1263,37,17,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1264,-2,121,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1265,1,113,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1266,-12,38,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1267,29,164,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1268,15,15,Ładna,Siłowy,Duże,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+1269,-2,64,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1270,-1,40,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1271,35,91,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1272,13,136,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1273,16,123,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1274,0,127,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1275,22,151,Ładna,Kardio,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1276,-1,50,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1277,16,42,Brzydka,Kardio,Duże,Buty do biegania,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1278,-6,30,Ładna,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1279,-16,21,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1280,12,164,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1281,7,91,Ładna,Kardio,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1282,-6,81,Ładna,Kardio,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1283,-10,33,Ładna,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1284,12,159,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1285,-20,60,Brzydka,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1286,10,51,Ładna,Regeneracja,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1287,21,90,Ładna,Kardio,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1288,-13,91,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1289,3,140,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1290,11,157,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1291,-7,64,Ładna,Kardio,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1292,26,177,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1293,38,143,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1294,14,22,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1295,40,106,Ładna,Siłowy,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1296,19,157,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1297,-19,125,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1298,2,167,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1299,21,96,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1300,39,49,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1301,-7,26,Brzydka,Siłowy,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1302,21,72,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1303,11,135,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1304,40,180,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1305,-14,41,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1306,-18,120,Ładna,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1307,-15,160,Ładna,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1308,31,154,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1309,30,96,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1310,28,172,Ładna,Siłowy,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1311,13,142,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1312,19,45,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1313,39,136,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1314,39,159,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1315,-20,80,Brzydka,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1316,40,75,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1317,37,157,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1318,39,40,Ładna,Kardio,Małe,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1319,24,92,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1320,-12,94,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1321,-3,50,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1322,34,99,Brzydka,Kardio,Duże,Rower,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1323,33,69,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1324,-4,40,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1325,22,122,Ładna,Regeneracja,Duże,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1326,22,43,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1327,-13,15,Brzydka,Kardio,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1328,-4,109,Ładna,Siłowy,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1329,25,66,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1330,28,90,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1331,28,159,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1332,15,89,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1333,4,90,Brzydka,Regeneracja,Małe,Buty do biegania,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1334,4,121,Ładna,Siłowy,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1335,22,60,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1336,-18,157,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1337,-18,33,Brzydka,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1338,33,133,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1339,0,137,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1340,-3,61,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1341,-20,93,Ładna,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1342,32,86,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1343,-10,94,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1344,39,177,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1345,-5,37,Ładna,Regeneracja,Duże,Rower,W domu,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1346,6,87,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1347,8,55,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1348,14,25,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1349,-17,99,Brzydka,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1350,13,138,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1351,26,70,Ładna,Siłowy,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1352,16,143,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1353,-13,71,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1354,25,140,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1355,-3,120,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1356,27,75,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1357,12,88,Ładna,Kardio,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1358,-14,167,Brzydka,Regeneracja,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1359,-9,95,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1360,5,120,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1361,-1,98,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1362,10,41,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1363,-15,109,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1364,19,58,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1365,37,16,Ładna,Regeneracja,Małe,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1366,-16,140,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1367,19,180,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1368,38,172,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1369,1,37,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1370,-19,140,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1371,-6,45,Ładna,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1372,31,107,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1373,6,22,Brzydka,Kardio,Małe,Buty do biegania,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1374,24,28,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1375,4,111,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1376,10,79,Ładna,Kardio,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1377,-7,54,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1378,13,74,Ładna,Kardio,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1379,2,131,Ładna,Kardio,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1380,-10,176,Brzydka,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1381,-9,113,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1382,25,44,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1383,4,16,Ładna,Regeneracja,Duże,Rower,Klub fitness,SZYBKI BIEG W II ZAKRESIE TĘTNA,rule_engine
+1384,33,87,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1385,-4,80,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1386,20,86,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1387,2,136,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1388,-15,36,Ładna,Kardio,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1389,17,18,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,LEKKI ROZRUCH BIEGOWY,rule_engine
+1390,34,62,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1391,35,34,Ładna,Regeneracja,Małe,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1392,6,167,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1393,11,130,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1394,13,146,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1395,34,75,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1396,16,74,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1397,30,33,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1398,40,68,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1399,11,59,Ładna,Siłowy,Małe,Rower,Klub fitness,SZOSOWY TRENING ROWEROWY,rule_engine
+1400,-7,178,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1401,23,97,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1402,33,38,Ładna,Siłowy,Duże,Rower,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1403,11,35,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1404,-13,51,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1405,33,68,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1406,20,112,Ładna,Regeneracja,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1407,20,41,Ładna,Regeneracja,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1408,8,46,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1409,-1,133,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1410,18,124,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1411,19,40,Ładna,Kardio,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1412,18,102,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1413,-6,113,Ładna,Siłowy,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1414,28,23,Ładna,Kardio,Duże,Buty do biegania,W domu,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1415,20,129,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1416,-6,160,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1417,6,157,Ładna,Regeneracja,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1418,23,52,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1419,14,55,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1420,2,18,Brzydka,Kardio,Małe,Buty do biegania,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1421,14,119,Ładna,Regeneracja,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1422,33,167,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1423,11,49,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1424,35,142,Brzydka,Kardio,Małe,Buty do biegania,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1425,-6,65,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1426,-9,48,Ładna,Regeneracja,Małe,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1427,0,156,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1428,16,67,Brzydka,Siłowy,Małe,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1429,40,73,Ładna,Kardio,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1430,20,58,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1431,19,87,Ładna,Siłowy,Duże,Buty do biegania,W domu,LEKKI ROZRUCH BIEGOWY,rule_engine
+1432,22,150,Brzydka,Regeneracja,Małe,Buty do biegania,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1433,-16,48,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1434,-3,157,Ładna,Siłowy,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1435,38,87,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1436,33,92,Ładna,Regeneracja,Duże,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1437,28,87,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1438,-19,33,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1439,27,102,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1440,34,142,Brzydka,Kardio,Duże,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine
+1441,-13,54,Brzydka,Regeneracja,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1442,4,84,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1443,29,152,Ładna,Regeneracja,Duże,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1444,-7,163,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1445,12,150,Ładna,Regeneracja,Małe,Buty do biegania,W domu,MOCNY TEMPORUN BIEGOWY,rule_engine
+1446,13,177,Ładna,Kardio,Małe,Buty do biegania,Klub fitness,MOCNY TEMPORUN BIEGOWY,rule_engine
+1447,24,41,Ładna,Regeneracja,Małe,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1448,36,62,Ładna,Siłowy,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1449,3,60,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1450,0,52,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1451,17,52,Brzydka,Kardio,Małe,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1452,1,166,Ładna,Siłowy,Małe,Rower,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1453,6,84,Brzydka,Regeneracja,Duże,Buty do biegania,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1454,5,100,Ładna,Siłowy,Małe,Buty do biegania,W domu,DŁUGI BIEG TLENOWY W TERENIE,rule_engine
+1455,30,63,Ładna,Kardio,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1456,0,89,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1457,-20,129,Ładna,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1458,32,53,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1459,33,116,Ładna,Siłowy,Małe,Rower,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1460,-10,151,Brzydka,Kardio,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1461,1,43,Brzydka,Kardio,Duże,Buty do biegania,Klub fitness,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1462,37,28,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1463,29,142,Ładna,Regeneracja,Małe,Buty do biegania,W domu,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1464,17,107,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1465,28,106,Ładna,Regeneracja,Duże,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1466,-7,144,Ładna,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1467,36,44,Ładna,Regeneracja,Małe,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1468,33,176,Ładna,Kardio,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1469,32,52,Brzydka,Siłowy,Duże,Buty do biegania,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1470,14,108,Brzydka,Siłowy,Duże,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1471,-1,153,Brzydka,Siłowy,Duże,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1472,34,142,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1473,39,93,Ładna,Regeneracja,Małe,Rower,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1474,-20,84,Brzydka,Kardio,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1475,-16,65,Ładna,Siłowy,Małe,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1476,-13,159,Brzydka,Kardio,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1477,10,75,Brzydka,Siłowy,Małe,Rower,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1478,0,121,Ładna,Siłowy,Duże,Buty do biegania,W domu,SPACER REGENERACYJNY W TERENIE,rule_engine
+1479,37,22,Ładna,Regeneracja,Duże,Rower,Klub fitness,KRÓTKI BIEG O PORANKU LUB WIECZOREM,rule_engine
+1480,-9,115,Brzydka,Regeneracja,Duże,Buty do biegania,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1481,7,124,Ładna,Kardio,Duże,Rower,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1482,21,71,Brzydka,Regeneracja,Duże,Rower,Klub fitness,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1483,24,103,Brzydka,Siłowy,Małe,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1484,17,49,Ładna,Siłowy,Małe,Rower,W domu,SZOSOWY TRENING ROWEROWY,rule_engine
+1485,-13,161,Brzydka,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1486,1,139,Ładna,Regeneracja,Duże,Buty do biegania,Klub fitness,SPACER REGENERACYJNY W TERENIE,rule_engine
+1487,22,43,Ładna,Regeneracja,Małe,Rower,Klub fitness,DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM,rule_engine
+1488,-10,121,Brzydka,Siłowy,Małe,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1489,-11,27,Ładna,Regeneracja,Duże,Rower,W domu,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1490,-6,38,Ładna,Siłowy,Duże,Rower,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1491,15,89,Brzydka,Kardio,Duże,Rower,Klub fitness,TRENAŻER ROWEROWY W DOMU,rule_engine
+1492,-3,26,Brzydka,Kardio,Małe,Rower,W domu,BIEŻNIA NA SIŁOWNI - INTERWAŁY,rule_engine
+1493,33,31,Brzydka,Regeneracja,Małe,Rower,W domu,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1494,6,170,Brzydka,Regeneracja,Małe,Rower,Klub fitness,TRENING MOBILITY I JOGA W DOMU,rule_engine
+1495,-15,54,Ładna,Siłowy,Małe,Buty do biegania,Klub fitness,ROZCIĄGANIE POZA SEZONEM,rule_engine
+1496,4,69,Brzydka,Siłowy,Duże,Buty do biegania,W domu,TRENING SIŁOWY W DOMU (HANTLE),rule_engine
+1497,24,45,Brzydka,Regeneracja,Duże,Rower,W domu,SAUNA I ROZCIĄGANIE NA SIŁOWNI,rule_engine
+1498,14,60,Brzydka,Siłowy,Małe,Rower,Klub fitness,SIŁOWNIA - TRENING CIĘŻKI FBW,rule_engine
+1499,35,58,Ładna,Kardio,Duże,Buty do biegania,Klub fitness,DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU,rule_engine
+1500,11,84,Brzydka,Kardio,Małe,Buty do biegania,W domu,TRENAŻER ROWEROWY W DOMU,rule_engine

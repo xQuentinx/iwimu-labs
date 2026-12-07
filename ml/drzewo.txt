@@ -1,0 +1,25 @@
+|--- remainder__temperatura <= -5.50
+|   |--- class: ROZCIĄGANIE POZA SEZONEM
+|--- remainder__temperatura >  -5.50
+|   |--- sym__pogoda_Brzydka <= 0.50
+|   |   |--- remainder__temperatura <= 22.50
+|   |   |   |--- remainder__temperatura <= 9.50
+|   |   |   |   |--- class: DŁUGI BIEG TLENOWY W TERENIE
+|   |   |   |--- remainder__temperatura >  9.50
+|   |   |   |   |--- class: SZOSOWY TRENING ROWEROWY
+|   |   |--- remainder__temperatura >  22.50
+|   |   |   |--- remainder__czas_min <= 45.50
+|   |   |   |   |--- class: KRÓTKI BIEG O PORANKU LUB WIECZOREM
+|   |   |   |--- remainder__czas_min >  45.50
+|   |   |   |   |--- class: DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU
+|   |--- sym__pogoda_Brzydka >  0.50
+|   |   |--- sym__cel_treningu_Kardio <= 0.50
+|   |   |   |--- sym__cel_treningu_Regeneracja <= 0.50
+|   |   |   |   |--- class: SIŁOWNIA - TRENING CIĘŻKI FBW
+|   |   |   |--- sym__cel_treningu_Regeneracja >  0.50
+|   |   |   |   |--- class: SAUNA I ROZCIĄGANIE NA SIŁOWNI
+|   |   |--- sym__cel_treningu_Kardio >  0.50
+|   |   |   |--- remainder__czas_min <= 45.00
+|   |   |   |   |--- class: BIEŻNIA NA SIŁOWNI - INTERWAŁY
+|   |   |   |--- remainder__czas_min >  45.00
+|   |   |   |   |--- class: TRENAŻER ROWEROWY W DOMU

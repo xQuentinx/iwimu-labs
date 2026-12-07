@@ -16,3 +16,19 @@ Regułowy system ekspertowy wspomagający dobór lokalizacji oraz rodzaju jednos
 * **Interfejs webowy (Streamlit):**
   ```bash
   python -m streamlit run app.py
+
+
+  ---
+
+## Zadanie Z4 – Dane z silnika i pierwsze drzewo decyzyjne
+
+### 1. Porównanie wyuczonego drzewa z regułami eksperta
+
+1. **Warunek w korzeniu (`temperatura <= -5.50` vs reguła `R17`):** Drzewo samodzielnie wybrało w korzeniu podział `temperatura <= -5.50` prowadzący bezpośrednio do klasy `ROZCIĄGANIE POZA SEZONEM`. Odpowiada to dokładnie regule `R17` (`temperatura < -5`) — dla liczb całkowitych `-5,5` jest dokładnym punktem środkowym między `-6` a `-5`.
+2. **Podział po pogodzie i gorących dniach (`pogoda` oraz `czas_min <= 45.50` vs reguły `P2`, `R14`, `R15`):** Dla ładnej pogody i temperatury powyżej `22,5°C` drzewo dzieli przypadki progiem `czas_min <= 45.50` na `KRÓTKI BIEG O PORANKU LUB WIECZOREM` oraz `DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU`, co odtwarza reguły `R14` (`czas_min <= 45`) i `R15` (`czas_min > 45`).
+3. **Przesunięcie progu czasu przy treningu kardio (`czas_min <= 46.00` vs reguła `R3`):** Dla brzydkiej pogody i celu `Kardio` drzewo wyznaczyło próg `czas_min <= 46.00` zamiast teoretycznego `45.50` (reguła `R3`: `czas_min <= 45`). Wynika to z losowego próbkowania — w zbiorze treningowym nie wylosowano przypadku o czasie dokładnie `46` minut dla tej kombinacji cech.
+
+### 2. Ograniczenia i interpretacja
+
+* **Co mierzy ocena:** Ponieważ etykiety wygenerował silnik regułowy (`label_source = rule_engine`), drzewo uczy się odtwarzać zapisane reguły eksperta, a nie weryfikować ich słuszność merytoryczną w rzeczywistości (do tego potrzebne byłyby dane z etykietami od prawdziwego trenera).
+* **Wpływ ograniczenia głębokości (`max_depth=4`):** Drzewo o głębokości 4 posiada 9 liści, dlatego łączy rzadsze lub głębsze gałęzie (np. rozróżnienie zależne od zmęczenia czy preferencji miejsca w pomieszczeniu) w klasę większościową danego poddrzewa.
