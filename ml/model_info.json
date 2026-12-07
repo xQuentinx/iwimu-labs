@@ -1,0 +1,29 @@
+{
+  "parametry": {
+    "max_depth": 6,
+    "min_samples_leaf": 5,
+    "random_state": 42
+  },
+  "metryka_wyboru": "f1_macro",
+  "wartosc_cv": 0.9972,
+  "odchylenie_cv": 0.0037,
+  "liczba_lisci": 17,
+  "klasy": [
+    "BIEŻNIA NA SIŁOWNI - INTERWAŁY",
+    "DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM",
+    "DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU",
+    "DŁUGI BIEG TLENOWY W TERENIE",
+    "KRÓTKI BIEG O PORANKU LUB WIECZOREM",
+    "LEKKI ROZRUCH BIEGOWY",
+    "MOCNY TEMPORUN BIEGOWY",
+    "ROZCIĄGANIE POZA SEZONEM",
+    "SAUNA I ROZCIĄGANIE NA SIŁOWNI",
+    "SIŁOWNIA - TRENING CIĘŻKI FBW",
+    "SPACER REGENERACYJNY W TERENIE",
+    "SZOSOWY TRENING ROWEROWY",
+    "SZYBKI BIEG W II ZAKRESIE TĘTNA",
+    "TRENAŻER ROWEROWY W DOMU",
+    "TRENING MOBILITY I JOGA W DOMU",
+    "TRENING SIŁOWY W DOMU (HANTLE)"
+  ]
+}

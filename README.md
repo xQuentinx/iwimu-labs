@@ -32,3 +32,33 @@ Regułowy system ekspertowy wspomagający dobór lokalizacji oraz rodzaju jednos
 
 * **Co mierzy ocena:** Ponieważ etykiety wygenerował silnik regułowy (`label_source = rule_engine`), drzewo uczy się odtwarzać zapisane reguły eksperta, a nie weryfikować ich słuszność merytoryczną w rzeczywistości (do tego potrzebne byłyby dane z etykietami od prawdziwego trenera).
 * **Wpływ ograniczenia głębokości (`max_depth=4`):** Drzewo o głębokości 4 posiada 9 liści, dlatego łączy rzadsze lub głębsze gałęzie (np. rozróżnienie zależne od zmęczenia czy preferencji miejsca w pomieszczeniu) w klasę większościową danego poddrzewa.
+
+---
+
+## Zadanie Z5 – Strojenie hiperparametrów i zamrożenie modelu
+
+### 1. Wybrany model i uzasadnienie (`ml/model.joblib`, `ml/model_info.json`)
+
+* **Parametry:** `max_depth = 6`, `min_samples_leaf = 5`, `random_state = 42` (17 liści).
+* **Wynik walidacji krzyżowej (`StratifiedGroupKFold(5)`):** `macro-F1 = 0.9972 ± 0.0037` (`macro-F1` na treningu: `1.0000`).
+* **Metryki out-of-fold na zbiorze treningowym:** `macro-F1 = 0.997`, `balanced accuracy = 0.997`, `accuracy = 0.998`.
+* **Uzasadnienie wyboru:** Dla głębokości od `2` do `5` drzewo wykazuje wyraźne niedouczenie (`macro-F1 CV` rośnie od `0.119` przy `max_depth=2` do `0.775` przy `max_depth=5`), ponieważ reguły w bazie wiedzy wymagają miejscami 5–6 podziałów binarnych (ze względu na kodowanie *one-hot* atrybutów wielowartościowych). Przy `max_depth = 6` wynik osiąga maksimum (`0.9972 ± 0.0037`) i remisuje z głębszymi drzewami (`max_depth = 8` oraz `None`). Spośród remisujących konfiguracji wybrano model najprostszy (`max_depth = 6` oraz największe `min_samples_leaf = 5`), aby ograniczyć złożoność drzewa i ryzyko przeuczenia. Zbiór testowy (`300` rekordów z `ml/podzial.json`) pozostał nieużywany do Zadania Z6.
+
+### 2. Lista klas zamrożonego modelu (16 klas)
+
+1. `BIEŻNIA NA SIŁOWNI - INTERWAŁY`
+2. `DYNAMICZNA RUNDA NA ROWERZE GRAVELOWYM`
+3. `DŁUGA PRZEJAŻDŻKA ROWEREM W CIENIU`
+4. `DŁUGI BIEG TLENOWY W TERENIE`
+5. `KRÓTKI BIEG O PORANKU LUB WIECZOREM`
+6. `LEKKI ROZRUCH BIEGOWY`
+7. `MOCNY TEMPORUN BIEGOWY`
+8. `ROZCIĄGANIE POZA SEZONEM`
+9. `SAUNA I ROZCIĄGANIE NA SIŁOWNI`
+10. `SIŁOWNIA - TRENING CIĘŻKI FBW`
+11. `SPACER REGENERACYJNY W TERENIE`
+12. `SZOSOWY TRENING ROWEROWY`
+13. `SZYBKI BIEG W II ZAKRESIE TĘTNA`
+14. `TRENAŻER ROWEROWY W DOMU`
+15. `TRENING MOBILITY I JOGA W DOMU`
+16. `TRENING SIŁOWY W DOMU (HANTLE)`
